@@ -4,6 +4,7 @@
   "private": true,
   "description": "An infinite-canvas micro-site for a personal book club archive, sourced from Are.na.",
   "scripts": {
+    "lint:outtrue": "oxlint .",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -23,6 +24,8 @@
     "@types/node": "^22.10.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "outtrue": "^1.1.0",
+    "oxlint": "^1.98.0",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0"
   }
