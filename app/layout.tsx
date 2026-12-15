@@ -41,7 +41,7 @@ export default function RootLayout({
   drawer: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${morello.variable} ${openRunde.variable}`}>
+    <html lang="en" className={[morello.variable, openRunde.variable].join(" ")}>
       <body>
         {children}
         {drawer}
