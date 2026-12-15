@@ -320,7 +320,7 @@ export default function Canvas({ books, layout }: CanvasProps) {
     <>
       <div
         ref={rootRef}
-        className={`canvas-root${dragging ? " dragging" : ""}`}
+        className={dragging ? "canvas-root dragging" : "canvas-root"}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={endPointer}
